@@ -10,10 +10,10 @@
 
 <br/>
 
-[![Website](https://shieldcn.dev/badge/Website-hakt.tech-black?logo=vercel&variant=secondary&theme=zinc&font=geist&size=sm)](https://hakt.tech)
-[![Client Portal](https://shieldcn.dev/badge/Client_Portal-Gated-18181b?logo=auth0&variant=secondary&theme=zinc&font=geist&size=sm)](https://hakt.tech/portal)
-[![Discovery Call](https://shieldcn.dev/badge/Discovery_Call-Book_Online-0A66C2?logo=googlecalendar&variant=secondary&theme=zinc&font=geist&size=sm)](https://hakt.tech/contact)
-[![Contact](https://shieldcn.dev/badge/Contact-hello@hakt.tech-EA4335?logo=gmail&variant=secondary&theme=zinc&font=geist&size=sm)](mailto:hello@hakt.tech)
+[![Website](https://shieldcn.dev/badge/Website-hakttechnologies.com-black?logo=vercel&variant=secondary&theme=zinc&font=geist&size=sm)](https://hakttechnologies.com)
+[![Client Portal](https://shieldcn.dev/badge/Client_Portal-Gated-18181b?logo=auth0&variant=secondary&theme=zinc&font=geist&size=sm)](https://hakttechnologies.com/portal)
+[![Discovery Call](https://shieldcn.dev/badge/Discovery_Call-Book_Online-0A66C2?logo=googlecalendar&variant=secondary&theme=zinc&font=geist&size=sm)](https://hakttechnologies.com/contact)
+[![Contact](https://shieldcn.dev/badge/Contact-hello@hakttechnologies.com-EA4335?logo=gmail&variant=secondary&theme=zinc&font=geist&size=sm)](mailto:hello@hakttechnologies.com)
 [![Location](https://shieldcn.dev/badge/HQ-Bengaluru%2C%20India-0A66C2?logo=googlemaps&variant=secondary&theme=zinc&font=geist&size=sm)](https://maps.google.com/?q=Bengaluru,India)
 
 <br/>
@@ -133,16 +133,16 @@ Whether you are looking to build a new platform from the ground up or modernize 
 
 <div align="center">
 
-[![Explore Website](https://shieldcn.dev/badge/Website-hakt.tech-black?logo=vercel&variant=branded&color=000000&font=geist&size=lg)](https://hakt.tech)
+[![Explore Website](https://shieldcn.dev/badge/Website-hakttechnologies.com-black?logo=vercel&variant=branded&color=000000&font=geist&size=lg)](https://hakttechnologies.com)
 &nbsp;&nbsp;
-[![Book Discovery Call](https://shieldcn.dev/badge/Schedule_Call-Book_Online-0A66C2?logo=googlecalendar&variant=branded&color=0A66C2&font=geist&size=lg)](https://hakt.tech/contact)
+[![Book Discovery Call](https://shieldcn.dev/badge/Schedule_Call-Book_Online-0A66C2?logo=googlecalendar&variant=branded&color=0A66C2&font=geist&size=lg)](https://hakttechnologies.com/contact)
 &nbsp;&nbsp;
-[![Send Email](https://shieldcn.dev/badge/Email-hello@hakt.tech-EA4335?logo=gmail&variant=branded&color=EA4335&font=geist&size=lg)](mailto:hello@hakt.tech)
+[![Send Email](https://shieldcn.dev/badge/Email-hello@hakttechnologies.com-EA4335?logo=gmail&variant=branded&color=EA4335&font=geist&size=lg)](mailto:hello@hakttechnologies.com)
 
 <br/>
 
 **Headquarters:** Bengaluru, Karnataka, India  
-**Client Portal:** [hakt.tech/portal](https://hakt.tech/portal) &nbsp;|&nbsp; **Inquiries:** [hello@hakt.tech](mailto:hello@hakt.tech)
+**Client Portal:** [hakttechnologies.com/portal](https://hakttechnologies.com/portal) &nbsp;|&nbsp; **Inquiries:** [hello@hakttechnologies.com](mailto:hello@hakttechnologies.com)
 
 </div>
 
